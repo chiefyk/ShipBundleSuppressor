@@ -1,0 +1,6 @@
+{
+    // Set to false once you are confident no SB ships are slipping through.
+    // When true, a warning is logged every time a broken SB type is detected
+    // at spawn time (either on the map layer or entering 3D).
+    "logBreaches": true
+}

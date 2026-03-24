@@ -1,0 +1,13 @@
+{
+  "name": "Ship-Bundle Suppressor",
+  "version": "4.0",
+  "description": "Prevents Ship-Bundle's broken merchant vessel models from spawning. Redefines 6706 named historical ships and 574 production pool entries to use vanilla models via data sheets. Includes optional breach logging (configurable in config.json) to detect any SB types that slip through. Load AFTER Ship-Bundle.",
+  "author": "Chiefyk",
+  "supportedGameVersions": [
+    "2025.1.1"
+  ],
+  "assemblyName": "ShipBundleSuppressor",
+  "permissions": [
+    "Reflection"
+  ]
+}
